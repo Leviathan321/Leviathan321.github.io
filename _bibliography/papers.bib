@@ -13,6 +13,20 @@
   abstract     = {Simulation is widely used in the development and validation of automated driving systems (ADS) because it enables testing safety-critical behaviors without the risks and costs of onroad experimentation. During development, engineers often rely on different simulators: low-fidelity (LoFi) simulators support rapid prototyping and large-scale scenario exploration, while high-fidelity (HiFi) simulators provide realistic physics and perception modeling for reliable validation. However, integrating multiple simulators within the same testing workflow requires substantial engineering effort, and most pipelines therefore rely on a single simulator, limiting the ability to combine scalability with realism. In this paper, we present SimFusion, a multifidelity testing framework that dynamically orchestrates LoFi and HiFi simulations during test generation. SimFusion learns to predict whether simulations at different fidelity levels will agree on the criticality of a scenario. Scenarios likely to produce consistent outcomes are executed in fast LoFi simulation, while disagreement-prone cases are evaluated in HiFi simulation to ensure reliable failure detection. We evaluate SimFusion on two ADS stacks, Autoware Mini and the Frenetix motion planner, across four simulators: CARLA and BeamNG (HiFi) and CommonRoad and a ROS-based kinematic simulator (LoFi). SimFusion discovers more failures and achieves greater failure diversity than single-fidelity baselines while substantially reducing the number of HiFi simulations required. Our results show that multi-fidelity testing can improve both the effectiveness and scalability of system-level ADS validation, enabling faster testing cycles during system development and evolution.}
 }
 
+@inproceedings{2027-Sorokin-ICST,
+  code         = {https://github.com/ast-fortiss-tum/LUNAR},
+  author       = {Lev Sorokin and Ivan Maloshtan and Txomin Trebino and Ken E. Friedl and Andrea Stocco},
+  title        = {{LUNAR}: Search-Based Generation of Multi-Turn Conversations through Intent-Level Abstractions},
+  booktitle    = {Proceedings of the 20th IEEE International Conference on Software Testing, Verification and Validation (ICST)},
+  year         = {2027},
+  pdf          = {2027-Sorokin-ICST.pdf},
+  series       = {ICST '27},
+  publisher    = {IEEE},
+  abbr         = {ICST},
+  bibtex_show  = {true},
+  abstract     = {Large language models are increasingly deployed in conversational systems to enable natural language interaction in domains such as navigation and in-vehicle assistance. However, testing these systems remains challenging because many failures emerge only across multiple dialogue turns, involving evolving user preferences, co-references, and stateful dialogue dynamics. To address this challenge, we present LUNAR, a search-based testing framework for multi-turn conversational LLM systems. LUNAR models conversations through user intents and formulates dialogue generation as a multi-objective optimization problem, enabling systematic exploration of dialogue trajectories that expose failure-inducing behaviors. We evaluate LUNAR on two representative conversational domains across four systems, including navigation and in-vehicle control, considering both open-source and industrial systems instantiated with multiple LLM configurations. Our results show that LUNAR consistently outperforms state-of-the-art approaches, identifying up to 7x more failure-inducing conversations.}
+}
+
 @misc{2026-Sorokin-STELLARD,
     title={Diversity-Guided Search-Based Testing of Large Language Model Applications}, 
     author = {Lev Sorokin and Ivan Vasilev and Ken E. Friedl and Andrea Stocco},

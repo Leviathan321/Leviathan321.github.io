@@ -7,6 +7,12 @@
   paper: 2026-Sorokin-SANER
   badge: SANER'26 Distinguished Paper
 
+- name: LUNAR
+  icon: lunar.svg
+  description: Search-based generation of multi-turn conversations for testing conversational LLM systems.
+  github: https://github.com/ast-fortiss-tum/LUNAR
+  paper: 2027-Sorokin-ICST
+
 - name: OpenSBT
   icon: opensbt.png
   description: Modular framework for search-based testing of automated driving systems.

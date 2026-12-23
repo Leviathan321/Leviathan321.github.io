@@ -33,5 +33,5 @@ My research focuses on making AI-enabled systems reliable and safe through autom
 
 Current research themes:
 
-* **Testing LLM-based applications** :speech_balloon: — search-based testing of LLM apps, vision-language models, and in-car conversational assistants [ICSE 2027, SANER 2026, ASE 2026, JSS 2026, ITSC 2026]
-* **Simulation-based testing of automated driving systems** :oncoming_automobile: — multi-fidelity testing and simulator ensembles [ICSE 2027, EMSE 2026]
+* **Testing LLM-based applications** :speech_balloon: — search-based testing of LLM apps, vision-language models, and in-car conversational assistants [ICST 2027, SANER 2026, ASE 2026, JSS 2026, ITSC 2026, DeepTest 2026]
+* **Simulation-based testing of automated driving systems** :oncoming_automobile: — multi-fidelity testing and simulator ensembles [ICSE 2027, EMSE 2026, ICSE 2024 Demo, DeepTest 2024]
