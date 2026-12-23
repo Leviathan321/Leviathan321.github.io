@@ -1,6 +1,6 @@
 # Lev Sorokin — personal website
 
-Built with [al-folio](https://github.com/alshedivat/al-folio) (Jekyll), based on the setup of [tsigalko18.github.io](https://github.com/tsigalko18/tsigalko18.github.io).
+Built with [al-folio](https://github.com/alshedivat/al-folio) (Jekyll).
 
 ## Where to edit content
 
