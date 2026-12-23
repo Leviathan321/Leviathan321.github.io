@@ -75,6 +75,9 @@ ninja.data = [{
           section: "News",},{id: "news-pushpin-the-paper-simfusion-multi-fidelity-simulation-based-testing-of-automated-driving-systems-has-been-accepted-for-publication-at-icse-2027",
           title: ':pushpin: The paper SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems has been...',
           description: "",
+          section: "News",},{id: "news-pushpin-the-paper-lunar-search-based-generation-of-multi-turn-conversations-through-intent-level-abstractions-has-been-accepted-for-publication-at-icst-2027",
+          title: ':pushpin: The paper LUNAR: Search-Based Generation of Multi-Turn Conversations through Intent-Level Abstractions has...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
